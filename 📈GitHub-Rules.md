@@ -1,5 +1,7 @@
 <h2>📔 Git Branch Rule - GitHub Flow </h2>
 
+![solitour-mobile drawio](https://github.com/user-attachments/assets/fc06c792-7fd8-4dfc-aade-aee4fba26ade)
+
 | Branch | Description | Naming Examples |
 | -- | -- | -- |
 | main | 출시 가능한 프로덕션 코드를 모아두는 브랜치입니다. 배포된 각 버전을 Tag를 사용하여 표시해둡니다. Tag Naming은 v1.0.1과 같이 표시합니다. | v1.0.1 |
