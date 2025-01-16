@@ -24,6 +24,6 @@
 </details>
 
 <details>
-  <summary>🔧트러블슈팅</summary>
+  <summary>🔧Troubleshooting</summary>
 
 </details>
