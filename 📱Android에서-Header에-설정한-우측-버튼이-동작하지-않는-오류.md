@@ -79,6 +79,41 @@ export const DiaryRegisterButton = ({methods}: DiaryRegisterButtonProps) => {
 
 ## 📖 해결 방법
 
+https://github.com/react-navigation/react-navigation/issues/7052
+
+위의 링크에 따르면 2025년 1월 15일을 기준으로 react-navigation 라이브러리를 Android에서 사용하고 있을 때 onPress가 정상적으로 동작하지 않는 오류가 발생하고 있습니다. 해당 문제를 해결하기 위해 다음과 같이 onPress 대신 onPressOut를 사용하여 버튼 클릭 시 콜백 함수가 정상적으로 동작하도록 수정하였습니다.
+
+
+```typescript
+import {tw} from '@src/libs/tailwind';
+import {Diary} from '@src/types/diary';
+import React, {useState} from 'react';
+import {UseFormReturn} from 'react-hook-form';
+import {Pressable, Text} from 'react-native';
+
+interface DiaryRegisterButtonProps {
+  methods: UseFormReturn<Diary, any, undefined>;
+}
+
+export const DiaryRegisterButton = ({methods}: DiaryRegisterButtonProps) => {
+  const [count, setCount] = useState(0);
+  const handleSubmit = () => {
+    setCount(value => value + 1);
+    console.log(methods.getValues('title'));
+  };
+
+  return (
+    <Pressable
+      style={({pressed}) => {
+        return tw.style([pressed ? 'bg-slate-100' : '', 'rounded-2xl p-2']);
+      }}
+      onPressOut={() => handleSubmit()}>
+      <Text style={tw`font-semibold text-primary-green`}>{count}</Text>
+    </Pressable>
+  );
+};
+```
+
 <br />
 
 ## 📚 참고 자료
