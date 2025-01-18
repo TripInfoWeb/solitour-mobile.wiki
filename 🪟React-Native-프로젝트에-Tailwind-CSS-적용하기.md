@@ -33,14 +33,13 @@
   - [Prettier 설정하기](#prettier-설정하기)
   - [Editor: Format On Save](#editor-format-on-save)
 - [참고 자료](#참고-자료)
-- [Comments](#comments)
 
 <br />
 <br />
 
 ## 개요
 
-이번 글에서는 React Native 프로젝트에 Tailwind CSS 설정 방법에 대해 설명하겠습니다.
+이번 글에서는 React Native 프로젝트에 Tailwind CSS를 적용한 방법에 대해 설명하겠습니다.
 
 <br />
 <br />
