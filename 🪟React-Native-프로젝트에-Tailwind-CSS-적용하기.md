@@ -377,25 +377,25 @@ npm install --save-dev prettier prettier-plugin-tailwindcss
 
 ### Editor: Format On Save
 
-파일을 저장할 떄마다 자동으로 코드 포맷팅을 적용하려면 VSCode 설정에서 다음과 같이 `Editor: Format On Save` 항목을 체크하면 됩니다.
+파일을 저장할 때마다 자동으로 코드 포맷팅을 적용하려면 VSCode 설정에서 다음과 같이 `Editor: Format On Save` 항목을 체크하면 됩니다.
 
-<img src="/assets/img/front-end/prettier-eslint/pic3.png" alt="pic3" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border-radius: 0.5rem"/>
+![pic3](https://github.com/user-attachments/assets/ec09d44f-3684-410b-8706-c698ed252f68)
 
-<img src="/assets/img/front-end/prettier-eslint/pic4.png" alt="pic4" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border-radius: 0.5rem"/>
+![pic4](https://github.com/user-attachments/assets/3f940884-ae43-401f-bc81-8a6bb13270d2)
 
 <br />
 
 이후 `Default Formatter`를 `Prettier - Code formatter`로 변경합니다.
 
-<img src="/assets/img/front-end/prettier-eslint/pic5.png" alt="pic5" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border-radius: 0.5rem"/>
+![pic5](https://github.com/user-attachments/assets/c282b3f6-c5c2-4cf3-8951-36faadcb6ffd)
 
 <br />
 
 마지막으로 `settings.json` 파일을 확인하여 `"editor.formatOnSave": true`로 설정되어 있는지 확인합니다.
 
-<img src="/assets/img/front-end/prettier-eslint/pic6.png" alt="pic6" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border-radius: 0.5rem"/>
+![pic6](https://github.com/user-attachments/assets/dc93906d-80b3-43c2-8281-96b9d78d8c38)
 
-<img src="/assets/img/front-end/prettier-eslint/pic7.png" alt="pic7" style="box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border-radius: 0.5rem"/>
+![pic7](https://github.com/user-attachments/assets/29507af2-ca85-4710-8339-4055e9879b93)
 
 <br />
 <br />
