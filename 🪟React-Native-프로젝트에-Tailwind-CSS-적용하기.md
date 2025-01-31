@@ -1,6 +1,6 @@
 <i>Environment</i>
 
-- <i>OS: Windows 11</i>
+- <i>OS: Android</i>
 - <i>react-native v0.76.5</i>
 - <i>nativewind v4.1.23</i>
 - <i>react-native-reanimated v3.16.5</i>
