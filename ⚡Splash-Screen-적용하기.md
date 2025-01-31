@@ -1,6 +1,6 @@
 <i>Environment</i>
 
-- <i>OS: Windows 11</i>
+- <i>OS: Android</i>
 - <i>react-native v0.76.5</i>
 - <i>react-native-splash-screen v3.3.0</i>
 
