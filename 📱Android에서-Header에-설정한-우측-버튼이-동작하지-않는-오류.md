@@ -77,7 +77,7 @@ export const DiaryRegisterButton = ({methods}: DiaryRegisterButtonProps) => {
 
 <br />
 
-## 📖 해결 방법
+## 📖 해결 과정
 
 https://github.com/react-navigation/react-navigation/issues/7052
 
