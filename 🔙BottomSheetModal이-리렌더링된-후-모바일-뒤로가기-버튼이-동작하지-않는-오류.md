@@ -25,7 +25,7 @@ BottomSheetModal을 연 상태에서 BottomSheetModal이 리렌더링된 후 모
 
 <br />
 
-## 📖 해결 방법
+## 📖 해결 과정
 
 기존에 구현한 useBackHandler 커스텀 훅은 다음과 같이 작성되어 있었습니다.
 
