@@ -31,7 +31,7 @@
 </details>
 
 <details open>
-  <summary>⚠️트러블슈팅 해결 경험</summary>
+  <summary>🔑트러블슈팅 해결 경험</summary>
 
   - [📱Android에서 Header에 설정한 우측 버튼이 동작하지 않는 오류](https://github.com/TripInfoWeb/solitour-mobile/wiki/%F0%9F%93%B1Android%EC%97%90%EC%84%9C-Header%EC%97%90-%EC%84%A4%EC%A0%95%ED%95%9C-%EC%9A%B0%EC%B8%A1-%EB%B2%84%ED%8A%BC%EC%9D%B4-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%98%A4%EB%A5%98)
   - [📱BottomSheetModal이 다른 UI 요소에 의해 가려지는 오류](https://github.com/TripInfoWeb/solitour-mobile/wiki/%F0%9F%93%B1BottomSheetModal%EC%9D%B4-%EB%8B%A4%EB%A5%B8-UI-%EC%9A%94%EC%86%8C%EC%97%90-%EC%9D%98%ED%95%B4-%EA%B0%80%EB%A0%A4%EC%A7%80%EB%8A%94-%EC%98%A4%EB%A5%98)
